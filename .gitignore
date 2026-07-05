@@ -1,0 +1,7 @@
+lsystem
+__pycache__/
+*.pyc
+*.pyo
+*.full
+.DS_Store
+*.dSYM/
